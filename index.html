@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galerie tactile - FOAD CDWFS 2025</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="instructions">
+      <h3>💡 Gestes disponibles :</h3>
+      <ul>
+        <li>👉 Swipe gauche / droite : changer d’image</li>
+        <li>👆 Double tap : réinitialiser lors du zoom</li>
+        <li>🖱️ Molette : zoom sur PC</li>
+      </ul>
+    </div>
+
+    <div id="gallery" class="gallery-container">
+      <img id="gallery-image" src="assets/img/photo1.jpg" alt="Image tactile" />
+      <div id="zoom-info" class="zoom-info">Zoom x1.0</div>
+    </div>
+
+    <!-- ✅ Librairie Hammer.js depuis le CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+
+    <!-- ✅ Script compilé TypeScript -->
+    <script type="module" src="assets/js/ts/dist/script.js"></script>
+  </body>
+</html>
